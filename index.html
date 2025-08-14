@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>character roll</title>
+</head>
+<body>
+    <button onclick="displayresult()">roll!</button>
+    <h1 id="luckdisplay" style="color: gray;">luck: </h1>
+    <h1 id="sharddisplay" style="color: gray;">shards: </h1>
+    <h1 id="suremode" style="color: gray;">sure: </h1>
+    <h1 style="color: whitesmoke;">welcome to character roll. roll to start</h1>
+    <button id="togglebutton" onclick="togglebuttons()">hide buttons</button><br>
+    <button onclick="buy(10, 9)" class="button">buy 9 luck (10 shards)</button><br>
+    <button onclick="buy(20, 18)" class="button">buy 18 luck (20 shards)</button><br>
+    <button onclick="buy(50, 45)" class="button">buy 45 luck (50 shards)</button><br>
+    <button onclick="buy(100, 90)" class="button">buy 90 luck (100 shards)</button><br>
+    <button onclick="buy(500, 450)" class="button">buy 450 luck (500 shards)</button><br>
+    <button onclick="buy(1000, 900)" class="button">buy 900 luck (1000 shards)</button><br>
+    <button onclick="buy(2000, 1800)" class="button">buy 1800 luck (2000 shards)</button><br>
+    <button onclick="openurl('https://www.youtube.com/@jasonman123')" class="button">my youtube</button><br>
+    <button onclick="openurl('https://www.youtube.com/@jasonmanmain')" class="button">my main youtube</button><br>
+    <button onclick="openurl('https://www.github.com/trollballsgame')" class="button">my github</button><br>
+    <button onclick="openurl('characters.html')" class="button">characters</button><br>
+    <button onclick="togglesm()" class="button">toggle suremode</button><br>
+    <h2 id="result"></h2>
+    <h2 id="secretmessage"></h2>
+    <script src="script.js"></script>
+</body>
+</html>
